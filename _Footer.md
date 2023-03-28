@@ -1,0 +1,1 @@
+Image "Loans" by [Got Credit](https://www.gotcredit.com/) is licensed under [Creative Commons.](https://creativecommons.org/licenses/by/2.0/)
